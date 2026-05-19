@@ -1,0 +1,14 @@
+{
+  "name": "quyen-studio-server",
+  "version": "1.0.0",
+  "description": "Quyền Studio - Media Agency Management System Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:seed": "node src/scripts/seedDB.js"
+  },
+  "keywords": ["media", "studio", "management"],
+  "author": "Quyền Studio",
+  "license": "ISC"
+}
